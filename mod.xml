@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data author="Bredroll"
+      name="Expensive Mantas"
+      description="
+
+Significantly increase the purchase cost of new Mantas and more varied air albatross
+combat.
+
+The intention is to nerf the classic 'Manta heavy bombers' anti-carrier tactic.
+
+You can still build mantas but they now cost 10000cr.
+
+Changes:
+ - Manta - was 2500 now 10000cr
+ - Heavy bomb - was 50 now 100cr
+ - 20mm ammo production speed 10x faster
+ - 30mm ammo production speed 2x faster
+ - 40mm ammo production speed 2x faster
+ - Heavy bomb - production speed was 40 now 60 sec
+ - Mule IR cargo resupply - was 4 now 6 missiles
+ - Cloud layer base - was 2000m now 1000m
+
+" />

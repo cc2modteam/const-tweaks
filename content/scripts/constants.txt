@@ -108,7 +108,8 @@ item_vehicle_wheel_medium_production_cost 750
 item_vehicle_wheel_heavy_production_cost 1500
 item_vehicle_wheel_mule_production_cost 1000
 item_vehicle_wing_light_production_cost 1000
-item_vehicle_wing_heavy_production_cost 2500
+// default 2500
+item_vehicle_wing_heavy_production_cost 10000
 item_vehicle_rotor_light_production_cost 750
 item_vehicle_rotor_heavy_production_cost 1500
 item_vehicle_barge_production_cost 1000
@@ -121,7 +122,8 @@ item_attachment_turret_ciws_production_cost 250
 item_attachment_turret_missile_production_cost 250
 item_hardpoint_bomb_1_production_cost 10
 item_hardpoint_bomb_2_production_cost 25
-item_hardpoint_bomb_3_production_cost 50
+// default 50
+item_hardpoint_bomb_3_production_cost 100
 item_hardpoint_missile_ir_production_cost 50
 item_hardpoint_missile_laser_production_cost 60
 item_hardpoint_missile_aa_production_cost 50
@@ -184,7 +186,8 @@ item_attachment_turret_ciws_production_time 120
 item_attachment_turret_missile_production_time 120
 item_hardpoint_bomb_1_production_time 20
 item_hardpoint_bomb_2_production_time 30
-item_hardpoint_bomb_3_production_time 40
+// default 40
+item_hardpoint_bomb_3_production_time 60
 item_hardpoint_missile_ir_production_time 40
 item_hardpoint_missile_laser_production_time 40
 item_hardpoint_missile_aa_production_time 40
@@ -206,12 +209,15 @@ item_attachment_radar_golfball_production_time 180
 item_attachment_sonic_pulse_production_time 60
 item_attachment_smoke_launcher_stream_production_time 60
 item_attachment_smoke_launcher_explosive_production_time 60
-item_ammo_30mm_production_time 2
-item_ammo_40mm_production_time 3
+// default 2
+item_ammo_30mm_production_time 1
+// default 3
+item_ammo_40mm_production_time 1.5
 item_ammo_cruise_missile_production_time 80
 item_ammo_rocket_production_time 10
 item_ammo_flare_production_time 10
-item_ammo_20mm_production_time 1
+// default 1 (seems that < 1 is basically instant)
+item_ammo_20mm_production_time 0.9999
 item_ammo_100mm_production_time 10
 item_ammo_120mm_artillery_production_time 20
 item_ammo_160mm_artillery_production_time 30
@@ -253,7 +259,8 @@ logistics_container_30mm_ammo_capacity 250
 logistics_container_40mm_ammo_capacity 150
 logistics_container_100mm_ammo_capacity 20
 logistics_container_120mm_ammo_capacity 40
-logistics_container_ir_missile_ammo_capacity 4
+// default 4
+logistics_container_ir_missile_ammo_capacity 6
 flare_launcher_ammo_capacity 16
 smoke_launcher_stream_ammo_capacity 25
 smoke_launcher_explosive_ammo_capacity 16
@@ -355,7 +362,8 @@ cloud_size 550.0
 cloud_layer_count 5
 
 // base height of clouds
-cloud_height_base 2000.0
+// default 2000
+cloud_height_base 1000.0
 
 // height of each cloud layer
 cloud_height_layer 800.0
