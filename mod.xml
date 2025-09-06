@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data author="Bredroll"
+      name="Fast Ammo Production"
+      description="
+
+Significantly increase the build speed of small munitions
+
+Changes:
+ - 20mm ammo production speed 10x faster
+ - 30mm ammo production speed 2x faster
+ - 40mm ammo production speed 2x faster
+
+" />

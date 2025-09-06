@@ -206,12 +206,15 @@ item_attachment_radar_golfball_production_time 180
 item_attachment_sonic_pulse_production_time 60
 item_attachment_smoke_launcher_stream_production_time 60
 item_attachment_smoke_launcher_explosive_production_time 60
-item_ammo_30mm_production_time 2
-item_ammo_40mm_production_time 3
+// default 2
+item_ammo_30mm_production_time 1
+// default 3
+item_ammo_40mm_production_time 1.5
 item_ammo_cruise_missile_production_time 80
 item_ammo_rocket_production_time 10
 item_ammo_flare_production_time 10
-item_ammo_20mm_production_time 1
+// default 1 (seems that < 1 is basically instant)
+item_ammo_20mm_production_time 0.9999
 item_ammo_100mm_production_time 10
 item_ammo_120mm_artillery_production_time 20
 item_ammo_160mm_artillery_production_time 30
