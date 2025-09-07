@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <data author="Bredroll"
-      name="Fast Ammo Production"
+      name="Sky High"
       description="
 
+Significantly increase the 'stall' altitude for aircraft.
 Significantly increase the build speed of small munitions
 
 Changes:
  - 20mm ammo production speed 10x faster
- - 30mm ammo production speed 2x faster
- - 40mm ammo production speed 2x faster
+ - 5000m aircraft height limit (was 2000)
+ - 25km TV missile range
 
 " />
