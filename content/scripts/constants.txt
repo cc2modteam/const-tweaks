@@ -266,6 +266,14 @@ sonic_pulse_generator_ammo_capacity 1
 decoy_noisemaker_effectiveness 2.0
 
 // missile and torpedo steering effectiveness
+// missile 1 = IR
+// missile 2 = Laser
+// missile 3 = TV ?
+// missile 4 = AA
+// missile 5 = Rocket
+// missile_tv = TV ?
+// missile_cruise = CM
+
 missile_5_steering 0.0
 missile_1_steering 1.0
 missile_3_steering 1.0
@@ -298,7 +306,7 @@ bomb_2_explosion_damage_scale 2.5
 bomb_3_explosion_damage_scale 2.5
 missile_cruise_explosion_damage_scale 2.5
 bomb_fuel_tank_explosion_damage_scale 1.0
-missile_4_explosion_damage_scale 1.0
+missile_4_explosion_damage_scale 0.17
 missile_3_explosion_damage_scale 1.0
 missile_5_explosion_damage_scale 1.0
 missile_1_explosion_damage_scale 1.0
@@ -313,7 +321,7 @@ torpedo_sonar_buoy_explosion_damage_scale 1.0
 bomb_fuel_tank_explosion_magnitude 3
 bomb_1_explosion_magnitude 3
 bomb_2_explosion_magnitude 4
-missile_4_explosion_magnitude 4
+missile_4_explosion_magnitude 8
 missile_3_explosion_magnitude 4
 missile_5_explosion_magnitude 4
 missile_1_explosion_magnitude 4
