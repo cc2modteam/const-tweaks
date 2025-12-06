@@ -238,6 +238,7 @@ turret_droid_ammo_capacity 250
 turret_battle_cannon_ammo_capacity 40
 turret_heavy_cannon_ammo_capacity 12
 turret_carrier_main_gun_capacity 20
+turret_carrier_main_gun_salvo_count 5
 turret_plane_chaingun_ammo_capacity 400
 turret_ciws_ammo_capacity 400
 turret_missile_ammo_capacity 4
