@@ -256,6 +256,7 @@ logistics_container_100mm_ammo_capacity 20
 logistics_container_120mm_ammo_capacity 40
 logistics_container_ir_missile_ammo_capacity 4
 flare_launcher_ammo_capacity 16
+flare_launcher_cooldown_time 60
 smoke_launcher_stream_ammo_capacity 25
 smoke_launcher_explosive_ammo_capacity 16
 sonic_pulse_generator_ammo_capacity 1
