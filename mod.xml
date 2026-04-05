@@ -1,7 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <data author="Bredroll"
-      name="Consts tweak debug"
+      name="Experimental Aircraft Damage Rebalance"
       description="
 
-Debug constants.txt
+      Experimental attempt to mitigate the effects of larger aircraft hitboxes on anti-air guns.
+
+      All small calibre guns have reduced damage and aircraft have increased armour, ground units have reduced armour to compensate
+
 " />

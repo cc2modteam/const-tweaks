@@ -10,9 +10,9 @@ tv_missile_max_range 5000.0
 // projectile base damage values applied to the health of a struck vehicle
 projectile_type_15mm_damage 12
 projectile_type_20mm_damage 10
-projectile_type_25mm_damage 10
-projectile_type_30mm_damage 28
-projectile_type_40mm_damage 50
+projectile_type_25mm_damage 8
+projectile_type_30mm_damage 18
+projectile_type_40mm_damage 40
 projectile_type_100mm_damage 80
 projectile_type_100mm_heavy_damage 100
 projectile_type_flare_damage 0
@@ -60,18 +60,18 @@ drydock_hp 1000000
 // armour values per vehicle type
 default_armour 0
 carrier_armour 40
-land_wheel_light_armour 10
-land_wheel_medium_armour 20
-land_wheel_heavy_armour 40
-land_wheel_mule_armour 60
-air_wing_light_armour 0
+land_wheel_light_armour 0
+land_wheel_medium_armour 10
+land_wheel_heavy_armour 20
+land_wheel_mule_armour 30
+air_wing_light_armour 7
 air_wing_heavy_armour 4
-air_rotor_light_armour 0
-air_rotor_heavy_armour 4
+air_rotor_light_armour 5
+air_rotor_heavy_armour 2
 sea_barge_armour 60
 sea_ship_light_armour 40
 sea_ship_heavy_armour 60
-land_turret_armour 20
+land_turret_armour 10
 deployable_droid_armour 10
 drydock_armour 1000000
 
