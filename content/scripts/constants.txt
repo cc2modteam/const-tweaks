@@ -67,7 +67,7 @@ land_wheel_mule_armour 30
 air_wing_light_armour 7
 air_wing_heavy_armour 4
 air_rotor_light_armour 5
-air_rotor_heavy_armour 2
+air_rotor_heavy_armour 1
 sea_barge_armour 60
 sea_ship_light_armour 40
 sea_ship_heavy_armour 60
