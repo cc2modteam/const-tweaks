@@ -297,7 +297,9 @@ bomb_2_explosion_damage_scale 2.5
 bomb_3_explosion_damage_scale 2.5
 missile_cruise_explosion_damage_scale 2.5
 bomb_fuel_tank_explosion_damage_scale 1.0
-missile_4_explosion_damage_scale 1.0
+
+// aa missile
+missile_4_explosion_damage_scale 0.6
 missile_3_explosion_damage_scale 1.0
 missile_5_explosion_damage_scale 1.0
 missile_1_explosion_damage_scale 1.0
